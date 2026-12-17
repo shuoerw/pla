@@ -1,0 +1,14 @@
+group,layer,operator_phase,mode,passed,failed,variants,triton_fallbacks
+1,integration,GDN-PnD,backend,16,0,0,0
+2,integration,GDN-decode,backend,46,0,0,0
+3,integration,GDN-prefill,backend,33,0,0,0
+4,integration,KDA-PnD,backend,16,0,0,0
+5,integration,KDA-decode,backend,46,0,0,2
+6,integration,KDA-prefill,backend,35,0,0,0
+7,core,GDN-PnD,pla,13,0,104,0
+8,core,GDN-decode,pla,26,0,156,0
+9,core,GDN-prefill,pla,13,0,104,0
+10,core,KDA-PnD,kda-cp,10,0,100,0
+11,core,KDA-decode,pla,25,0,250,0
+12,core,KDA-prefill,kda-cp,14,0,140,0
+13,core,GDN-prefix,pla,1,0,8,0

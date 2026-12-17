@@ -1,0 +1,948 @@
+board,group,module,test,reason,passed_on
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[3-2-4-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[15-2-6-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[17-2-6-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[32-4-8-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[64-2-4-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[64-16-32-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[65-2-6-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[128-2-4-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_replay[257-2-4-True],padded token strides require the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[live_alias-must not overlap],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[output_alias-must be disjoint],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[short_cache-four steps],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[short_indices-one contiguous slot],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[cpu_indices-same device],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[gate_stride-flatten with one token stride],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[head_stride-one complete row],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[offset_stride-contiguous int32 sequence offsets],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_unsafe_storage[scratch_table-one contiguous slot],requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_gdn_verify_four_rejects_output_index_overflow,requires the M890P GDN verify kernel,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[qkv_width-False-k_last],only the packed API accepts a QKV width,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[qkv_width-True-k_last],only the packed API accepts a QKV width,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_zero-False-k_last],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_zero-False-k_last_packed],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_tail-False-k_last],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_tail-False-k_last_packed],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[bv_zero-False-k_last],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[bv_zero-False-k_last_packed],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-False-dtype0-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-False-dtype0-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-False-dtype1-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-False-dtype1-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-True-dtype0-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-True-dtype0-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-True-dtype1-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[False-True-dtype1-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-False-dtype0-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-False-dtype0-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-False-dtype1-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-False-dtype1-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-True-dtype0-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-True-dtype0-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-True-dtype1-1-3-252-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+OAM-810E,k-last-state-dtype,tests.test_k_last_state_dtype,test_kda_readonly_chain[True-True-dtype1-1-3-253-False],TC02 packed Verify descriptor metadata boundary,ZW-M890P
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[qkv_width-False-k_last],only the packed API accepts a QKV width,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[qkv_width-True-k_last],only the packed API accepts a QKV width,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_zero-False-k_last],CTA parameters are only exposed by the tunable API,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_zero-False-k_last_packed],CTA parameters are only exposed by the tunable API,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_tail-False-k_last],CTA parameters are only exposed by the tunable API,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[hv_cta_tail-False-k_last_packed],CTA parameters are only exposed by the tunable API,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[bv_zero-False-k_last],CTA parameters are only exposed by the tunable API,Inapplicable API
+ZW-M890P,k-last-state-dtype,tests.test_k_last_state_dtype,test_rejects_bad_heads[bv_zero-False-k_last_packed],CTA parameters are only exposed by the tunable API,Inapplicable API
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_fp32_correction_mt_offset[0],requires an M890P device,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_fp32_correction_mt_offset[1],requires an M890P device,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths0-32768-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths1-32768-False-False-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths2-16416-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths3-32768-True-True-False-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths4-65536-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths5-65600-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths6-98304-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths7-131072-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths8-131072-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths9-512-True-True-False-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths10-512-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths11-1024-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths12-4160-False-True-True-4-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths13-4160-False-True-True-6-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths14-4160-False-True-True-8-1],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths15-4160-False-True-True-8-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths16-4160-False-True-True-8-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths17-4160-False-True-True-12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths18-4160-False-True-True-16-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths19-4160-False-True-True-16-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths20-4160-False-True-True-16-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths21-4160-False-True-True-16-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths22-4160-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths23-4160-False-True-True-32-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths24-4160-False-True-True-32-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths25-4160-False-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths26-4160-False-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths27-4160-False-True-True-64-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths28-4160-False-True-True-64-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths29-4160-False-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths30-8192-False-True-True-4-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths31-8192-False-True-True-6-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths32-8192-False-True-True-8-1],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths33-8192-False-True-True-8-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths34-8192-False-True-True-8-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths35-8192-False-True-True-12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths36-8192-False-True-True-16-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths37-8192-False-True-True-16-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths38-8192-False-True-True-16-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths39-8192-False-True-False-16-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths40-8192-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths41-8192-False-True-True-32-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths42-8192-False-True-True-32-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths43-8192-False-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths44-8192-False-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths45-8192-False-True-True-64-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths46-8192-False-True-True-64-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths47-8192-False-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths48-512-True-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths49-511-True-True-False-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths50-1024-True-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths51-512-True-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths52-511-True-True-False-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths53-2048-True-True-False-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths54-1024-True-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths55-8192-True-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths56-32768-True-True-True-32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths57-512-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths58-511-True-True-False-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths59-1024-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths60-512-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths61-511-True-True-False-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths62-2048-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths63-1024-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths64-8192-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths65-32768-True-True-True-48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths66-512-True-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths67-511-True-True-False-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths68-1024-True-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths69-512-True-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths70-511-True-True-False-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths71-2048-True-True-False-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths72-1024-True-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths73-8192-True-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths74-32768-True-True-True-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths75-32768-True-True-False-12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths76-32768-False-True-True-12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths77-12288-True-True-False-32-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths78-16384-True-True-False-64-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths79-12288-False-True-True-64-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths80-12352-True-True-False-64-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths81-36864-True-True-False-128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths82-32768-False-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths83-1024-True-True-False-4-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths84-1024-False-True-True-4-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths85-8192-True-True-False-6-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths86-8192-True-True-False-12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths87-8191-True-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths88-605-True-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths89-640-True-True-False-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths90-605-True-False-False-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths91-920-True-True-True-16-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths92-920-True-True-False-16-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths93-1987-True-True-True-8-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths94-8192-True-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths95-32768-True-True-True-24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths96-32768-True-True-True-12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths97-12288-True-True-True-64-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[mixed-raw-short],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[mixed-raw-below-prefill-total],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[mixed-raw-below-longest-row],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[mixed-raw-long],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[mixed-raw-below-long-batch-total],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths103-32768-True-True-True-8-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_prefill[lengths104-32775-True-True-True-8-2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_calibrated_prefill_host_offsets[list],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_calibrated_prefill_host_offsets[cpu_tensor],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_calibrated_prefill_host_offsets[device_tensor],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_cp_preserves_early_history[24-8-False],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_cp_preserves_early_history[24-8-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_cp_preserves_early_history[12-4-False],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_cp_preserves_early_history[12-4-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_cp_keeps_small_segment_decays[12-4--7.5e-07],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_cp_keeps_small_segment_decays[24-8--4.5e-07],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_inverse_requires_coefficients,requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_inference_skips_inverse[32],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_inference_skips_inverse[48],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_inference_skips_inverse[128],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_packed_weak_gate_decay[24-8],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_packed_weak_gate_decay[12-4],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_packed_weak_gate_decay[32-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_packed_weak_gate_decay[48-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_packed_weak_gate_decay[128-16],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_packed_fp64_guard_uses_fp32_beta,requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[24-8-98304-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[24-8-131072-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[24-8-262144-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[24-8-131072-False],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[12-4-98304-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[12-4-131072-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[12-4-262144-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_folded_long_weak_decay[12-4-131072-False],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_prefill_graph_retains_warmed_metadata,requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_large_repair_preserves_live_initial_state[True-state_dtype0],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_large_repair_preserves_live_initial_state[True-state_dtype1],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_large_repair_preserves_live_initial_state[False-state_dtype2],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_qwen4_zero_start_prefill[1023-False],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_qwen4_zero_start_prefill[1024-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_qwen4_zero_start_prefill[8193-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_qwen4_zero_start_prefill[32768-True],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_qwen4_packed_repair[False],requires the 39-CU folded prefill schedule,ZW-M890P
+OAM-810E,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_qwen4_packed_repair[True],requires the 39-CU folded prefill schedule,ZW-M890P
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets0-8-32-False-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets0-8-32-False-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets0-8-32-True-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets0-8-32-True-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets1-8-32-False-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets1-8-32-False-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets1-8-32-True-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets1-8-32-True-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets2-2-6-False-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets2-2-6-False-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets2-2-6-True-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets2-2-6-True-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets3-16-48-False-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets3-16-48-False-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets3-16-48-True-dtype0],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_window_guard_matches_serial_after_input_changes[offsets3-16-48-True-dtype1],window guard dispatch under test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_padded_prefill_matches_compact_in_graph,padded guard dispatch requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_live_initial_matches_snapshot[mixed-short-pnd],live indexed repair dispatch requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_live_initial_matches_snapshot[wide-single-request],live indexed repair dispatch requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[pnd-p-first-fp32],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[pnd-d-first-fp32],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[pnd-d-first-bf16],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[pnd-p-first-legacy],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[pnd-d-first-legacy],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[mixed-with-empty-rows],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[h32-vd-inplace-d-first-remapped],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_mixed_batch_cta_order_matches_single_sequence[h32-vd-inplace-short-fallback],tc01 CTA ordering test requires 64-CU tc01,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[packed-4173-16-indexed-serial],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[packed-4173-16-dense-serial],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[packed-4173-16-dense-regular],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[packed-15900-8-indexed-serial],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[packed-4173-16-indexed-overlap],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[raw-4173-16-none-serial],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[raw-4173-16-dense-serial],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[raw-4173-16-dense-regular],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[raw-8192-16-none-overlap],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[activated-8192-16-none-serial],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_prefill_cp_dispatch[activated-15900-8-none-regular],requires tc01 FlashQLA,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype0-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-False-state_dtype1-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype0-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[False-True-state_dtype1-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype0-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-False-state_dtype1-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype0-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-none-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-legacy-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-False-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-16-2-lengths0],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-32-4-lengths1],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-1-lengths2],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-1-lengths3],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-1-lengths4],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-1-lengths5],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-2-lengths6],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-2-lengths7],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-2-lengths8],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-2-lengths9],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-4-lengths10],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-4-lengths11],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-4-lengths12],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_automatic_overlap_stays_serial[True-True-state_dtype1-indexed-True-8-4-lengths13],tc01 automatic CP admission coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-none-state_dtype0-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-none-state_dtype0-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-none-state_dtype1-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-none-state_dtype1-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-legacy-state_dtype0-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-legacy-state_dtype0-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-legacy-state_dtype1-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-legacy-state_dtype1-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-indexed-state_dtype0-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-indexed-state_dtype0-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-indexed-state_dtype1-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[False-indexed-state_dtype1-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-none-state_dtype0-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-none-state_dtype0-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-none-state_dtype1-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-none-state_dtype1-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-legacy-state_dtype0-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-legacy-state_dtype0-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-legacy-state_dtype1-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-legacy-state_dtype1-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-indexed-state_dtype0-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-indexed-state_dtype0-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-indexed-state_dtype1-dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_sequence_mapping[True-indexed-state_dtype1-dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_empty_sequence_keeps_indexed_slots[dtype0],tc01 scheduling coverage,OAM-810E
+ZW-M890P,real-gate-qwen-prefill,tests.test_qwen38_real_gate_prefill,test_tc01_lpt_empty_sequence_keeps_indexed_slots[dtype1],tc01 scheduling coverage,OAM-810E
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_inverse_conditioning_guard_patterns[mixed_row_high_order_ill-state_dtype0],requires PLA_FLASHKDA_TC02_INVERSE_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_inverse_conditioning_guard_patterns[mixed_row_high_order_ill-state_dtype1],requires PLA_FLASHKDA_TC02_INVERSE_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_inverse_conditioning_guard_patterns[dense_ill_conditioned-state_dtype0],requires PLA_FLASHKDA_TC02_INVERSE_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_inverse_conditioning_guard_patterns[dense_ill_conditioned-state_dtype1],requires PLA_FLASHKDA_TC02_INVERSE_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_inverse_conditioning_guard_selection[mixed_row_high_order_ill-True],requires PLA_FLASHKDA_TC02_INVERSE_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_inverse_conditioning_guard_selection[dense_ill_conditioned-True],requires PLA_FLASHKDA_TC02_INVERSE_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_orthogonal_prefix_preserves_fp32_state_projection[False-halves-state_dtype0-first],requires PLA_FLASHKDA_TC02_PREFIX_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_orthogonal_prefix_preserves_fp32_state_projection[True-halves-state_dtype1-first],requires PLA_FLASHKDA_TC02_PREFIX_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_orthogonal_prefix_preserves_fp32_state_projection[True-permuted-state_dtype2-first],requires PLA_FLASHKDA_TC02_PREFIX_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_orthogonal_prefix_preserves_fp32_state_projection[False-halves-state_dtype4-last_beta_zero],requires PLA_FLASHKDA_TC02_PREFIX_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_orthogonal_prefix_preserves_fp32_state_projection[True-halves-state_dtype5-weak_beta],requires PLA_FLASHKDA_TC02_PREFIX_REPAIR=1,TC02 repair flags
+ZW-M890P,kda-prefill-tc02,tests.test_kda_prefill_tc02,test_orthogonal_prefix_preserves_fp32_state_projection[True-permuted-state_dtype6-later_approximate],requires PLA_FLASHKDA_TC02_PREFIX_REPAIR=1,TC02 repair flags
+OAM-810E,real-gate-kimi-prefill,tests.test_kimi_k3_real_gate_prefill,test_passive_carry_precision[real-gate-0],requires TC02 PPU,ZW-M890P
+OAM-810E,real-gate-kimi-prefill,tests.test_kimi_k3_real_gate_prefill,test_passive_carry_precision[real-gate-2],requires TC02 PPU,ZW-M890P
+OAM-810E,real-gate-kimi-prefill,tests.test_kimi_k3_real_gate_prefill,test_passive_carry_precision[radix-0],requires TC02 PPU,ZW-M890P
+OAM-810E,real-gate-kimi-prefill,tests.test_kimi_k3_real_gate_prefill,test_passive_carry_precision[radix-2],requires TC02 PPU,ZW-M890P

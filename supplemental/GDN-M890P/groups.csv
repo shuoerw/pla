@@ -1,0 +1,5 @@
+group,layer,operator_phase,mode,passed,failed,variants,triton_fallbacks
+1,core,GDN-verify4,pla,24,0,144,0
+2,integration,GDN-verify4,backend,24,0,0,0
+3,core,GDN-prefill,pla,6,0,48,0
+4,integration,GDN-prefill,backend,6,0,0,0
